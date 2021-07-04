@@ -5,6 +5,7 @@ The first use of Retina User can be assisted with some guidance. As a user you a
 `$ java -jar sef-VERSION.jar`
 
 ### Create Batch
+batch.json (example)
 ```
 {
   "outputPath" : ".",
