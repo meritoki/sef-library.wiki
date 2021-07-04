@@ -5,3 +5,11 @@ SEF Library is a Java Library for creating SEF Files. It contains a feature to w
 ### Author
 * Joaquin Osvaldo Rodriguez
 
+### Contributors
+* Dr. Pablo Canziani
+* Dr. Yuri Brugnara
+
+## Implementation
+An implementation is the process of manifesting an instance of a system.
+### Guide
+#### Use
