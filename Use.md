@@ -14,6 +14,10 @@ The first use of Retina User can be assisted with some guidance. As a user you a
     "code" : "C3S_Argentina",
     "link" : "NA"
   },
+  "solar" : {
+    "longitude" : -58.3816,
+    "description": "Buenos Aires"
+  },
   "station" : {
     "name" : "Bahía Blanca",
     "id" : "Bahía_Blanca",
@@ -36,7 +40,7 @@ The first use of Retina User can be assisted with some guidance. As a user you a
     "NW" : "315"
   },
   "excels" : [ {
-    "fileName" : "/home/jorodriguez/Drive/UTN/Documents/UTN/File/Data/Volume/1881/OMA 1881 TII - 1860 Bahía Blanca + Observaciones.xlsx",
+    "fileName" : "Station.xlsx",
     "spreadSheets" : [ {
       "index" : 1,
       "attribute" : {
