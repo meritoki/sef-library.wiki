@@ -12,4 +12,4 @@ SEF Library is a Java Library for creating SEF Files. It contains a feature to w
 ## Implementation
 An implementation is the process of manifesting an instance of a system.
 ### Guide
-#### Use
+#### [Use](https://github.com/meritoki/sef-library/wiki/Use)
