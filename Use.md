@@ -1,6 +1,6 @@
 # Use
 ## Beginner
-The first use of Retina User can be assisted with some guidance. As a user you are executing a desktop application within an operating system. The restrictions of physical memory and processing apply to the performance of Retina User. The application allows for a user to perform the process of Data Rescue, from start to finish, using human labor. Access to machine learning is only provided in Retina Pro, Team, and Enterprise packages or with a subscription to Retina Web Services (RWS). 
+The first use of the SEF Library can be assisted with some guidance. As a user you are executing a command application within an operating system. The restrictions of physical memory and processing apply to the performance of the SEF Library. The application allows for a user to perform the process of creating new SEF Files from existing XLSX Spreadsheets. 
 ##### Execute
 `$ java -jar sef-VERSION.jar`
 
