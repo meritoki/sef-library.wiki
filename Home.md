@@ -7,6 +7,7 @@ SEF Library is a Java Library for creating SEF Files. It contains a feature to w
 
 ### Contributors
 * Dr. Pablo Canziani
+* Dr. Gabriela Lakkis
 * Dr. Yuri Brugnara
 
 ## Implementation
